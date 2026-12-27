@@ -1,40 +1,26 @@
 import { useLang } from "@/i18n/LanguageContext";
+import type { Lang } from "@/i18n/translations";
 
-const LanguageToggle = ({ compact = false }: { compact?: boolean }) => {
-  const { lang, setLang } = useLang();
-  const base = "px-2 py-1 font-semibold rounded-md transition-colors text-base";
+const options: Lang[] = ["bs", "en"];
+
+const LanguageToggle = ({ className = "" }: { className?: string }) => {
+  const { lang, setLang, t } = useLang();
+
   return (
-    <div
-      className={`inline-flex items-center gap-0.5 rounded-lg border border-border bg-secondary/50 p-0.5 ${
-        compact ? "" : ""
-      }`}
-      role="group"
-      aria-label="Language switcher"
-    >
-      <button
-        type="button"
-        onClick={() => setLang("en")}
-        aria-pressed={lang === "en"}
-        className={`${base} ${
-          lang === "en"
-            ? "bg-primary text-primary-foreground"
-            : "text-muted-foreground hover:text-primary"
-        }`}
-      >
-        EN
-      </button>
-      <button
-        type="button"
-        onClick={() => setLang("bs")}
-        aria-pressed={lang === "bs"}
-        className={`${base} ${
-          lang === "bs"
-            ? "bg-primary text-primary-foreground"
-            : "text-muted-foreground hover:text-primary"
-        }`}
-      >
-        BS
-      </button>
+    <div role="group" aria-label={t.nav.language} className={`flex rounded-md border ${className}`}>
+      {options.map((option) => (
+        <button
+          key={option}
+          type="button"
+          onClick={() => setLang(option)}
+          aria-pressed={lang === option}
+          className={`min-h-11 min-w-11 rounded-[5px] text-[15px] font-semibold uppercase ${
+            lang === option ? "bg-primary text-primary-foreground" : "hover:bg-secondary"
+          }`}
+        >
+          {option}
+        </button>
+      ))}
     </div>
   );
 };

@@ -1,44 +1,23 @@
-import Header from "@/components/Header";
-import HeroSection from "@/components/HeroSection";
-import DigitalTransformSection from "@/components/DigitalTransformSection";
-import TelecomSection from "@/components/TelecomSection";
-import IoTSection from "@/components/IoTSection";
-import DroneSection from "@/components/DroneSection";
-import AIAgentsSection from "@/components/AIAgentsSection";
+import AboutSection from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
-import pageBg from "@/assets/page-bg.jpg";
+import Header from "@/components/Header";
+import HeroSection from "@/components/HeroSection";
+import ProjectsSection from "@/components/ProjectsSection";
+import ServicesSection from "@/components/ServicesSection";
 
-const Index = () => {
-  return (
-    <div className="relative min-h-screen overflow-x-hidden">
-      {/* Fixed background image with dark overlay for readability */}
-      <div
-        className="fixed inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${pageBg})` }}
-        aria-hidden="true"
-      />
-      <div
-        className="fixed inset-0 z-0"
-        style={{
-          background:
-            "linear-gradient(180deg, hsl(var(--background) / 0.75) 0%, hsl(var(--background) / 0.70) 50%, hsl(var(--background) / 0.85) 100%)",
-        }}
-        aria-hidden="true"
-      />
-      <div className="relative z-10">
-        <Header />
-        <HeroSection />
-        <DigitalTransformSection />
-        <TelecomSection />
-        <IoTSection />
-        <DroneSection />
-        <AIAgentsSection />
-        <ContactSection />
-        <Footer />
-      </div>
-    </div>
-  );
-};
+const Index = () => (
+  <div id="vrh" className="min-h-screen">
+    <Header />
+    <main>
+      <HeroSection />
+      <ProjectsSection />
+      <ServicesSection />
+      <AboutSection />
+      <ContactSection />
+    </main>
+    <Footer />
+  </div>
+);
 
 export default Index;
