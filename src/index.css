@@ -1,108 +1,141 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 220 20% 10%;
-    --foreground: 210 40% 95%;
+    --background: 210 50% 98%;
+    --foreground: 217 58% 10%;
 
-    --card: 220 18% 14%;
-    --card-foreground: 210 40% 95%;
+    --card: 0 0% 100%;
+    --card-foreground: 217 58% 10%;
 
-    --popover: 220 18% 14%;
-    --popover-foreground: 210 40% 95%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 217 58% 10%;
 
-    --primary: 187 100% 50%;
-    --primary-foreground: 220 20% 6%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 16% 18%;
-    --secondary-foreground: 210 40% 95%;
+    --secondary: 210 57% 95%;
+    --secondary-foreground: 217 58% 10%;
 
-    --muted: 220 14% 20%;
-    --muted-foreground: 215 20% 65%;
+    --muted: 210 57% 95%;
+    --muted-foreground: 213 20% 36%;
 
-    --accent: 187 100% 50%;
-    --accent-foreground: 220 20% 6%;
+    --accent: 210 57% 95%;
+    --accent-foreground: 217 58% 10%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 14% 22%;
-    --input: 220 14% 22%;
-    --ring: 187 100% 50%;
+    --border: 210 33% 83%;
+    --input: 210 33% 83%;
+    --ring: 221 83% 53%;
 
     --radius: 0.75rem;
 
-    --sidebar-background: 220 18% 12%;
-    --sidebar-foreground: 210 40% 95%;
-    --sidebar-primary: 187 100% 50%;
-    --sidebar-primary-foreground: 220 20% 6%;
-    --sidebar-accent: 220 14% 20%;
-    --sidebar-accent-foreground: 210 40% 95%;
-    --sidebar-border: 220 14% 22%;
-    --sidebar-ring: 187 100% 50%;
+    /* Podnožje */
+    --band: 211 70% 10%;
+    --band-foreground: 211 31% 74%;
 
-    --cyan-glow: 187 100% 50%;
-    --cyan-muted: 187 60% 40%;
+    /* Kvadrat s ikonom u spisku projekata */
+    --tile: 224 76% 48%;
+    --tile-foreground: 0 0% 100%;
+
+    /* Zelena je rezervisana za RapidTrack */
+    --track: 156 81% 23%;
+    --stage: 217 80% 90%;
+    --stage-track: 149 32% 86%;
+    --bezel: 217 58% 10%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 217 58% 10%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 57% 95%;
+    --sidebar-accent-foreground: 217 58% 10%;
+    --sidebar-border: 210 33% 83%;
+    --sidebar-ring: 221 83% 53%;
   }
-}
 
-@layer base {
+  .dark {
+    color-scheme: dark;
+
+    --background: 211 68% 7%;
+    --foreground: 212 48% 94%;
+
+    --card: 211 68% 12%;
+    --card-foreground: 212 48% 94%;
+
+    --popover: 211 68% 12%;
+    --popover-foreground: 212 48% 94%;
+
+    --primary: 195 100% 61%;
+    --primary-foreground: 211 68% 7%;
+
+    --secondary: 212 68% 15%;
+    --secondary-foreground: 212 48% 94%;
+
+    --muted: 212 68% 15%;
+    --muted-foreground: 211 27% 72%;
+
+    --accent: 212 68% 15%;
+    --accent-foreground: 212 48% 94%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 211 46% 25%;
+    --input: 211 46% 25%;
+    --ring: 195 100% 61%;
+
+    --band: 212 74% 5%;
+    --band-foreground: 211 27% 68%;
+
+    --tile: 211 67% 22%;
+    --tile-foreground: 196 100% 78%;
+
+    --track: 153 54% 55%;
+    --stage: 211 67% 22%;
+    --stage-track: 159 57% 15%;
+    --bezel: 213 73% 3%;
+
+    --sidebar-background: 211 68% 12%;
+    --sidebar-foreground: 212 48% 94%;
+    --sidebar-primary: 195 100% 61%;
+    --sidebar-primary-foreground: 211 68% 7%;
+    --sidebar-accent: 212 68% 15%;
+    --sidebar-accent-foreground: 212 48% 94%;
+    --sidebar-border: 211 46% 25%;
+    --sidebar-ring: 195 100% 61%;
+  }
+
   * {
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-background text-foreground;
-    font-family: 'Inter', sans-serif;
-    font-size: 1.125rem;
-    line-height: 1.65;
+    @apply bg-background font-sans text-[17px] leading-normal text-foreground;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Montserrat', sans-serif;
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline outline-[3px] outline-offset-2 outline-ring;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: hsl(220 18% 12%);
-}
-::-webkit-scrollbar-thumb {
-  background: hsl(240 12% 20%);
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: hsl(187 100% 50% / 0.3);
-}
-
-/* Glow effects */
-.cyan-glow {
-  text-shadow: 0 0 20px hsl(187 100% 50% / 0.5), 0 0 40px hsl(187 100% 50% / 0.2);
-}
-
-.card-glow:hover {
-  box-shadow: 0 0 30px hsl(187 100% 50% / 0.1), 0 0 60px hsl(187 100% 50% / 0.05);
-}
-
-/* Grid pattern background */
-.grid-pattern {
-  background-image: 
-    linear-gradient(hsl(240 12% 16% / 0.3) 1px, transparent 1px),
-    linear-gradient(90deg, hsl(240 12% 16% / 0.3) 1px, transparent 1px);
-  background-size: 60px 60px;
-}
-
-/* Gradient text */
-.gradient-text {
-  background: linear-gradient(135deg, hsl(187 100% 50%), hsl(200 100% 60%));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+@layer components {
+  .page-wrap {
+    @apply mx-auto w-full max-w-[1200px] px-4 sm:px-5;
+  }
 }
