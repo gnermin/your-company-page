@@ -15,7 +15,7 @@ const bs = {
   },
   hero: {
     title: "Od radio-mreže do aplikacije",
-    desc: "NG Consulting iz Travnika projektuje telekomunikacijske mreže i pravi softver za praćenje, RF mjerenje, IoT sisteme,\u00a0\nkontrolu dronova i nastavni proces.",
+    desc: "NG Consulting iz Travnika projektuje telekomunikacijske mreže i pravi softver za praćenje, planiranje i nadzor TK sistema, IoT sisteme,\u00a0\nkontrolu dronova i nastavni proces.",
     ctaPrimary: "Pogledaj projekte",
     ctaSecondary: "Javi se",
   },
