@@ -32,7 +32,7 @@ const bs = {
       },
       {
         t: "Internet stvari",
-        d: "Senzori, prenos podataka i platforma na kojoj se mjerenja prate i alarmi šalju ljudima.",
+        d: "Upravljanje senzorima, prenosom podataka i platforma na kojoj se mjerenja prate i alarmi šalju odgovarajućim licima. Prediktivna analiza ponašanja sistema.",
       },
       {
         t: "Dronovi",
