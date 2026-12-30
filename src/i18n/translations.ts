@@ -47,9 +47,9 @@ const bs = {
   about: {
     title: "Ko smo",
     name: "van. prof. dr. Nermin Goran",
-    role: "Diplomirani inženjer elektrotehnike i doktor tehničkih nauka. Vanredni profesor na Univerzitetu u Sarajevu i Univerzitetu u Zenici.",
-    p1: "U informacijsko-komunikacijskom sektoru radi više od 20 godina, od optičkih i bežičnih mreža do modela mašinskog učenja. Nadzirao je preko 20 projekata pristupne mreže.",
-    p2: "U Sarajevu predaje kvalitet komunikacijskih usluga, a u Zenici algoritme, softversko inženjerstvo i vještačku inteligenciju. Objavio je više od 40 radova i koautor je udžbenika „Kontrola kvaliteta komunikacijskih usluga“ (Sarajevo, 2022).",
+    role: "Doktor tehničkih nauka, diplomirani inženjer elektrotehnike. Vanredni profesor na Univerzitetu u Sarajevu i Univerzitetu u Zenici.",
+    p1: "U informacijsko-komunikacijskom sektoru radi više od 25 godina. Bavio se razvojem optičkih i bežičnih mreža, planiranjem nadziranjem i konsaltingom. Nadzirao je preko 50 projekata pristupnih mreža. Trenutno radi na prediktivnim AI modelima, GENAI i upotrebnom algoritama kod planiranja IoT i TK sistema.",
+    p2: "U Sarajevu predaje multimedijske komunikaicje i upravljanje kvalitetom komunikacijskih usluga, dok u Zenici algoritme, softversko inženjerstvo, kontrolu kvaliteta softvera, IoT i vještačku inteligenciju. Objavio je više od 40 radova i autor je udžbenika „Kontrola kvaliteta komunikacijskih usluga“ (Sarajevo, 2022).",
   },
   contact: {
     title: "Opišite nam šta vam treba",
