@@ -71,7 +71,7 @@ export const featured: FeaturedProject[] = [
       en: "RapidGeo on a phone: the start screen, in Bosnian",
     },
     desc: {
-      bs: "Od snimaka s drona do karte oštećenja i izvještaja. Nalaze potvrđuje inženjer.",
+      bs: "Kompletan centar za kontrolu i nadzor sistema za dojavu. Praćenje misija dronom, odluke i analiza.",
       en: "From drone photos to a damage map and a report. An engineer confirms the findings.",
     },
     links: [{ label: { bs: "Probaj demo", en: "Try the demo" }, host: "rapidgeo.gnnvision.com" }],
