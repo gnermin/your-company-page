@@ -97,7 +97,7 @@ export const teaching: ListedProject[] = [
     name: "DrONE1 simulator",
     icon: Gamepad2,
     desc: {
-      bs: "Vježbanje letenja kvadkopterom u pregledniku, tastaturom ili džojstikom. Ulaz s prijavom.",
+      bs: "Vježbanje letenja kvadkopterom u pregledniku, tastaturom ili džojstikom.",
       en: "Practice flying a quadcopter in the browser, with a keyboard or gamepad. Sign-in required.",
     },
     host: "drone1.gnnvision.com",
