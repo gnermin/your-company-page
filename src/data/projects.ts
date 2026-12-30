@@ -58,7 +58,7 @@ export const featured: FeaturedProject[] = [
       en: "RapidRF on a phone: a radio link between two points on a map",
     },
     desc: {
-      bs: "Planiranje radio-mreža: veza od tačke do tačke i pokrivenost na karti.",
+      bs: "Planiranje radio-mreža: PTP veze, planiranje DMR-a, LoRaWAN i celularnih mreža. NMS sistemi.",
       en: "Radio network planning: point-to-point links and coverage on a map.",
     },
     links: [{ label: { bs: "Pristup na upit", en: "Access on request" } }],
