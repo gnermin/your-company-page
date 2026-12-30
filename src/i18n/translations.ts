@@ -36,7 +36,7 @@ const bs = {
       },
       {
         t: "Dronovi",
-        d: "Snimanje i pregled infrastrukture, mapiranje terena i prepoznavanje oštećenja na snimcima.",
+        d: "Snimanje i pregled infrastrukture, mapiranje terena i prepoznavanje oštećenja na snimcima. Automatizacija leta.\u00a0",
       },
       {
         t: "Softver i vještačka inteligencija",
