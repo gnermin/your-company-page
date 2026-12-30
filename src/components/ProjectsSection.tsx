@@ -51,7 +51,7 @@ const ProjectRow = ({ project, className = "" }: { project: ListedProject; class
         <Icon className="h-6 w-6" aria-hidden="true" />
       </span>
       <div className="min-w-0">
-        <h3 className="text-[19px] font-semibold leading-tight">{project.name}</h3>
+        <h3 className="text-[19px] font-semibold leading-tight">{lang === "en" ? project.nameEn ?? project.name : project.name}</h3>
         <p className="text-muted-foreground">{project.desc[lang]}</p>
         <p className={`${addressClass} text-primary`}>{project.host}</p>
       </div>

@@ -98,8 +98,8 @@ const en: Dict = {
     toDay: "Switch to light mode",
   },
   hero: {
-    title: "From radio networks to apps",
-    desc: "NG Consulting from Travnik designs telecom networks and builds software for tracking, measurement, drones and teaching.",
+    title: "From system solutions to apps",
+    desc: "NG Consulting from Travnik designs telecommunications networks and builds software for tracking, planning and supervising telecommunications systems, IoT systems,\u00a0\ndrone control and teaching.",
     ctaPrimary: "See the projects",
     ctaSecondary: "Get in touch",
   },
@@ -112,15 +112,15 @@ const en: Dict = {
     items: [
       {
         t: "Telecommunications",
-        d: "Radio networks (DMR, LoRaWAN, NB-IoT), fiber to the home, VoIP and computer networks. Design, construction and expert supervision.",
+        d: "Radio network planning (DMR, LoRaWAN, NB-IoT), and design of FTTH, VoIP and computer networks. Design, implementation and expert supervision.",
       },
       {
         t: "Internet of Things",
-        d: "Sensors, data transfer and a platform that shows the measurements and sends alarms to people.",
+        d: "Management of sensors and data transmission, with a platform for monitoring measurements and sending alarms to the appropriate people. Predictive analysis of system behavior.",
       },
       {
         t: "Drones",
-        d: "Filming and inspecting infrastructure, mapping terrain and finding damage in photos.",
+        d: "Filming and inspecting infrastructure, mapping terrain and identifying damage in imagery. Flight automation.\u00a0",
       },
       {
         t: "Software and artificial intelligence",
@@ -130,10 +130,10 @@ const en: Dict = {
   },
   about: {
     title: "About",
-    name: "Nermin Goran, PhD",
-    role: "Electrical engineer with a PhD in technical sciences. Associate professor at the University of Sarajevo and the University of Zenica.",
-    p1: "He has worked in information and communication technology for more than 20 years, from fiber and wireless networks to machine learning models. He has supervised over 20 access network projects.",
-    p2: "He teaches quality of communication services in Sarajevo, and algorithms, software engineering and artificial intelligence in Zenica. He has published more than 40 papers and co-wrote the textbook “Kontrola kvaliteta komunikacijskih usluga” (Sarajevo, 2022).",
+    name: "Assoc. Prof. Nermin Goran, PhD",
+    role: "Doctor of technical sciences and graduate electrical engineer. Associate professor at the University of Sarajevo and the University of Zenica.",
+    p1: "He has worked in the information and communication technology sector for more than 25 years. His work has included the development of fiber-optic and wireless networks, planning, supervision and consulting. He has supervised over 50 access network projects. He is currently working on predictive AI models, generative AI and the use of algorithms in planning IoT and telecommunications systems.",
+    p2: "In Sarajevo, he teaches multimedia communications and communication service quality management. In Zenica, he teaches algorithms, software engineering, software quality control, IoT and artificial intelligence. He has published more than 40 papers and is the author of the textbook “Kontrola kvaliteta komunikacijskih usluga” (Communication Service Quality Control, Sarajevo, 2022).",
   },
   contact: {
     title: "Tell us what you need",

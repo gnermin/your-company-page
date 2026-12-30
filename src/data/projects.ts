@@ -27,6 +27,7 @@ export type FeaturedProject = {
 
 export type ListedProject = {
   name: string;
+  nameEn?: string;
   icon: LucideIcon;
   desc: Text;
   host: string;
@@ -59,7 +60,7 @@ export const featured: FeaturedProject[] = [
     },
     desc: {
       bs: "Planiranje radio-mreža: PTP veze, planiranje DMR-a, LoRaWAN i celularnih mreža. NMS sistemi.",
-      en: "Radio network planning: point-to-point links and coverage on a map.",
+      en: "Radio network planning: PTP links, DMR, LoRaWAN and cellular network planning. NMS systems.",
     },
     links: [{ label: { bs: "Pristup na upit", en: "Access on request" } }],
   },
@@ -68,11 +69,11 @@ export const featured: FeaturedProject[] = [
     image: rapidgeo,
     imageAlt: {
       bs: "RapidGeo na telefonu: početni ekran s natpisom Pretvorite snimke drona u odluke",
-      en: "RapidGeo on a phone: the start screen, in Bosnian",
+      en: "RapidGeo on a phone: the start screen with the heading Turn drone footage into decisions",
     },
     desc: {
       bs: "Kompletan centar za kontrolu i nadzor sistema za dojavu. Praćenje misija dronom, odluke i analiza.",
-      en: "From drone photos to a damage map and a report. An engineer confirms the findings.",
+      en: "A complete center for controlling and monitoring alert systems. Drone mission tracking, decisions and analysis.",
     },
     links: [{ label: { bs: "Probaj demo", en: "Try the demo" }, host: "rapidgeo.gnnvision.com" }],
   },
@@ -98,21 +99,23 @@ export const teaching: ListedProject[] = [
     icon: Gamepad2,
     desc: {
       bs: "Vježbanje letenja kvadkopterom u pregledniku, tastaturom ili džojstikom.",
-      en: "Practice flying a quadcopter in the browser, with a keyboard or gamepad. Sign-in required.",
+      en: "Practice flying a quadcopter in the browser, with a keyboard or joystick.",
     },
     host: "drone1.gnnvision.com",
   },
   {
     name: "Nastava",
+    nameEn: "Teaching",
     icon: BookOpen,
     desc: {
       bs: "Materijali za studente, predmet po predmet. Ulaz s korisničkim imenom.",
-      en: "Course materials for students, subject by subject. Sign-in required.",
+      en: "Course materials for students, subject by subject. Access with a username.",
     },
     host: "nastava.gnnvision.com",
   },
   {
     name: "Kviz platforma",
+    nameEn: "Quiz platform",
     icon: ListChecks,
     desc: {
       bs: "Student unese šestocifreni kod i radi test. Radi i bez interneta.",

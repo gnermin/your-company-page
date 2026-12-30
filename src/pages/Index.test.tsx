@@ -84,9 +84,9 @@ describe("početna stranica", () => {
   });
 
   it("prebacuje jezik", async () => {
-    expect(container.querySelector("h1")).toHaveTextContent("Od radio-mreže do aplikacije");
+    expect(container.querySelector("h1")).toHaveTextContent("Od sistemskog rješenja do aplikacije");
     await click("en");
-    expect(container.querySelector("h1")).toHaveTextContent("From radio networks to apps");
+    expect(container.querySelector("h1")).toHaveTextContent("From system solutions to apps");
     expect(document.documentElement.lang).toBe("en");
   });
 
