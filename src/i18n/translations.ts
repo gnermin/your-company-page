@@ -28,7 +28,7 @@ const bs = {
     items: [
       {
         t: "Telekomunikacije",
-        d: "Radio-mreže (DMR, LoRaWAN, NB-IoT), optika do kuće, VoIP i računarske mreže. Projektovanje, izvedba i stručni nadzor.",
+        d: "Planiranje radio-mreže (DMR, LoRaWAN, NB-IoT), projektovanje FTTH, VoIP i računarskih mreža. Projektovanje, izvedba i stručni nadzor.",
       },
       {
         t: "Internet stvari",
